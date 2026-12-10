@@ -1,0 +1,7 @@
+{
+  "title": "Certified view and expert skipping in quantized one-vs-one ensembles: code and results",
+  "upload_type": "software",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}],
+  "license": "MIT",
+  "keywords": ["quantized neural networks", "one-versus-one ensembles", "early termination", "integer-only inference", "interval bounds"]
+}
